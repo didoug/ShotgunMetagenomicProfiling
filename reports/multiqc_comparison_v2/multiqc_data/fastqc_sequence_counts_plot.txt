@@ -1,0 +1,5 @@
+Sample	Unique Reads	Duplicate Reads
+results | fastqc | SRR6468499_1.fastq.gz	10060513.0	1715253.0
+results | fastqc | SRR6468499_2.fastq.gz	10084991.0	1690627.0
+results | fastqc_clean | SRR6468499_1.clean.fastq.gz	9066715.0	1615731.0
+results | fastqc_clean | SRR6468499_2.clean.fastq.gz	9068356.0	1614090.0

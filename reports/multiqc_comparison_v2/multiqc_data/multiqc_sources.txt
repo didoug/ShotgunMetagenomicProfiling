@@ -1,0 +1,6 @@
+Module	Section	Sample Name	Source
+fastp	all_sections	results | fastp | SRR6468499_1.fastq.gz_results | fastp | SRR6468499_2.fastq.gz	/home/bydou/metagenomics_course/project_01/results/fastp/SRR6468499.json
+FastQC	all_sections	results | fastqc | SRR6468499_1.fastq.gz	/home/bydou/metagenomics_course/project_01/results/fastqc/SRR6468499_1_fastqc.zip
+FastQC	all_sections	results | fastqc | SRR6468499_2.fastq.gz	/home/bydou/metagenomics_course/project_01/results/fastqc/SRR6468499_2_fastqc.zip
+FastQC	all_sections	results | fastqc_clean | SRR6468499_1.clean.fastq.gz	/home/bydou/metagenomics_course/project_01/results/fastqc_clean/SRR6468499_1.clean_fastqc.zip
+FastQC	all_sections	results | fastqc_clean | SRR6468499_2.clean.fastq.gz	/home/bydou/metagenomics_course/project_01/results/fastqc_clean/SRR6468499_2.clean_fastqc.zip

@@ -1,0 +1,53 @@
+Detecting adapter sequence for read1...
+>I7_Nextera_Transposase_1 | >Trans2_rc | >I7_Nextera_Transposase_1 | >Trans2_rc
+CTGTCTCTTATACACATCTCCGAGCCCACGAGAC
+
+Detecting adapter sequence for read2...
+>I5_Nextera_Transposase_1 | >Trans1_rc | >I5_Nextera_Transposase_1 | >Trans1_rc
+CTGTCTCTTATACACATCTGACGCTGCCGACGA
+
+Read1 before filtering:
+total reads: 11775618
+total bases: 1172782901
+Q20 bases: 1154800306(98.4667%)
+Q30 bases: 1093791381(93.2646%)
+Q40 bases: 294607513(25.1204%)
+
+Read2 before filtering:
+total reads: 11775618
+total bases: 1154832666
+Q20 bases: 1124719774(97.3924%)
+Q30 bases: 1060186023(91.8043%)
+Q40 bases: 283409816(24.5412%)
+
+Read1 after filtering:
+total reads: 10682446
+total bases: 1000865708
+Q20 bases: 990878730(99.0022%)
+Q30 bases: 945798338(94.498%)
+Q40 bases: 270477850(27.0244%)
+
+Read2 after filtering:
+total reads: 10682446
+total bases: 997189032
+Q20 bases: 984436777(98.7212%)
+Q30 bases: 932215593(93.4843%)
+Q40 bases: 259509055(26.0241%)
+
+Filtering result:
+reads passed filter: 21364892
+reads failed due to low quality: 623864
+reads failed due to too many N: 808
+reads failed due to too short: 1561672
+reads with adapter trimmed: 6990751
+bases trimmed due to adapters: 212508361
+
+Duplication rate: 3.40056%
+
+Insert size peak (evaluated by paired-end reads): 101
+
+JSON report: results/fastp/SRR6468499.json
+HTML report: results/fastp/SRR6468499.html
+
+fastp -i data/paired/SRR6468499_1.fastq.gz -I data/paired/SRR6468499_2.fastq.gz -o data/clean/SRR6468499_1.clean.fastq.gz -O data/clean/SRR6468499_2.clean.fastq.gz --detect_adapter_for_pe --qualified_quality_phred 20 --unqualified_percent_limit 30 --length_required 50 --n_base_limit 5 --thread 8 --html results/fastp/SRR6468499.html --json results/fastp/SRR6468499.json 
+fastp v1.0.1, time used: 29 seconds

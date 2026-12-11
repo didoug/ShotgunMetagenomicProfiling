@@ -1,0 +1,3 @@
+Sample	fastqc-percent_duplicates	fastqc-percent_gc	fastqc-avg_sequence_length	fastqc-median_sequence_length	fastqc-percent_fails	fastqc-total_sequences
+SRR6468499_1	14.565964217652692	47.0	99.59399957505948	101	20.0	11.775765999999999
+SRR6468499_2	14.35701870114454	47.0	98.06981391549895	101	20.0	11.775618

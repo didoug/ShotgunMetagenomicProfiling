@@ -1,0 +1,4 @@
+Sample	fastp-pct_duplication	fastp-after_filtering_q30_rate	fastp-after_filtering_q30_bases	fastp-filtering_result_passed_filter_reads	fastp-after_filtering_gc_content	fastp-pct_surviving_reads	fastp-pct_surviving_bases	fastp-pct_adapter	fastp-before_filtering_read1_mean_length	fastp-before_filtering_read2_mean_length	fastqc-percent_duplicates	fastqc-percent_gc	fastqc-avg_sequence_length	fastqc-median_sequence_length	fastqc-percent_fails	fastqc-total_sequences
+SRR6468499	3.4005599999999996	93.9921	1878.013931	21.364891999999998	47.084900000000005	90.71664858693616	85.84126899336896	29.683159728856694	99.0	98.0						
+SRR6468499_1											14.565964217652692	47.0	99.59399957505948	101	20.0	11.775765999999999
+SRR6468499_2											14.35701870114454	47.0	98.06981391549895	101	20.0	11.775618
